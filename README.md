@@ -2,7 +2,7 @@
 
 ## Overview
 
-This dataset contains human-annotated Korean restaurant reviews for conceptual metaphor identification. It was constructed for the study "Conceptual Metaphors in Korean Restaurant Reviews: An LLM-Based Analysis" (target venue: *Metaphor and Symbol*).
+This dataset contains human-annotated Korean restaurant reviews for conceptual metaphor identification. It was constructed for the study "Conceptual Metaphors in Korean Restaurant Reviews: An LLM-Based Analysis".
 
 ## Files
 
@@ -62,6 +62,6 @@ cmt_subset = annotation[annotation['Source'].notna()]  # 226 rows, 107 unique se
 - Inter-annotator agreement (IAA) metrics are discussed in the accompanying paper.
 - This dataset is shared for research purposes in conjunction with the above-mentioned study.
 
-## Data Source
+## Base Dataset
 
 The raw restaurant review corpus was sourced from Hwang (2024): https://github.com/Chaemin-Hwang/24-1_DSL_Modeling_NLP2_Restaurant_Review_Sentiment_Analysis
